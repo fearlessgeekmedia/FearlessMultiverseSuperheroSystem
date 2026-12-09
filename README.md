@@ -2,7 +2,7 @@
 
 A point-buy ruleset for a retro, menu-driven superhero RPG where you build your own hero, balance a civilian life, and fight villains tactically.
 
-**Status:** Draft v0.2
+**Status:** v1.0
 
 ## License and credit
 
